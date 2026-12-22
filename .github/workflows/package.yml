@@ -126,8 +126,8 @@ jobs:
           submodules: recursive
       - uses: actions/checkout@v4
         with:
-          repository: UniXNU/UniXNU
-          ref: ${{ steps.refs.outputs.unixnu_ref }}
+          repository: jinshuling606-crypto/UniXNU
+          ref: test/usb-power-parent
           path: UniXNU
           submodules: recursive
       - uses: actions/checkout@v4
